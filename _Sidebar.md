@@ -22,4 +22,4 @@
 ## 📆 Planning
 * [📋 Backlog](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%A6%84-%5BFE%5D-Backlog)
 ## 🤔 Discussion
-* []
+* [📚 Storybook 의 용도에 대한 고민](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%93%9A-Storybook-%EC%9D%98-%EC%9A%A9%EB%8F%84%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC)
