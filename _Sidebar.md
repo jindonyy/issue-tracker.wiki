@@ -1,4 +1,13 @@
 # [Home](https://github.com/jindonyy/issue-tracker/wiki)
+# 🌟 Agile
+<details>
+  <summary>📝 Daily Scrum</summary>
+    <ul>
+      <li><a href="https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%93%9D-Daily-Scrum#1%EC%A3%BC%EC%B0%A8220614--220617">1주차(22.06.14 ~ 22.06.17)</li>
+      <li><a href="https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%93%9D-Daily-Scrum#2%EC%A3%BC%EC%B0%A8220620--220624">2주차(22.06.20 ~ 22.06.24)</li>
+    </ul>
+</details>
+
 # 🚥 Project Rule
 * [🌏 Ground Rules](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%8C%8F-Ground-Rules)
 * [🌱 협업전략](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%8C%B1-%ED%98%91%EC%97%85%EC%A0%84%EB%9E%B5)
