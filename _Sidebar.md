@@ -7,6 +7,12 @@
       <li><a href="https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%93%9D-Daily-Scrum#2%EC%A3%BC%EC%B0%A8220620--220624">2주차(22.06.20 ~ 22.06.24)</li>
     </ul>
 </details>
+<details>
+  <summary>💭 주간회고</summary>
+    <ul>
+      <li><a href="https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%92%AD-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">1주차 주간회고(22.06.17)</li>
+    </ul>
+</details>
 
 # 🚥 Project Rule
 * [🌏 Ground Rules](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%8C%8F-Ground-Rules)
