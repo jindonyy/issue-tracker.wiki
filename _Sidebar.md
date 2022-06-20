@@ -6,3 +6,5 @@
 # 🦄 Frontend
 ## 📆 Planning
 * [📋 Backlog](https://github.com/jindonyy/issue-tracker/wiki/%F0%9F%A6%84-%5BFE%5D-Backlog)
+## 🤔 Discussion
+* []
