@@ -1,6 +1,6 @@
 ## 📒 스토리북에서 스타일 별 스토리 컴포넌트를 다 만드는게 유용할까?
 
-![스크린샷 2022-06-15 오후 10.17.25.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b8a5fff-d02a-4039-83c1-f0f5417e80b4/스크린샷_2022-06-15_오후_10.17.25.png)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7b8a5fff-d02a-4039-83c1-f0f5417e80b4/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-06-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.17.25.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220620%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220620T154159Z&X-Amz-Expires=86400&X-Amz-Signature=3ef48ecd83248ac5862eb58aea0c637dae189f95373c0347078c426d8cd527b3&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-06-15%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE%252010.17.25.png%22&x-id=GetObject)
 
 스토리 북을 이용해 위와 같이 버튼의 모든 스타일을 구현하던 중 모든 스토리 컴포넌트들을 다 만들어두는게 좋은지에 대한 의문이 들었다.
 
