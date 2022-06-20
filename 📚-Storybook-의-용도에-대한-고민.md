@@ -6,9 +6,7 @@
 
 ### ⁉️ 스토리 컴포넌트를 다 만든다는 건?
 
-![스크린샷 2022-06-16 오전 11.47.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4231619f-b632-4af1-a4f9-bb0a6709a7a3/스크린샷_2022-06-16_오전_11.47.19.png)
-
-![스크린샷 2022-06-16 오전 11.48.37.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b31f2616-d3cd-4df0-ae49-b116826ad31e/스크린샷_2022-06-16_오전_11.48.37.png)
+![스크린샷 2022-06-16 오전 11.47.19.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4231619f-b632-4af1-a4f9-bb0a6709a7a3/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-06-16_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.47.19.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220620%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220620T154215Z&X-Amz-Expires=86400&X-Amz-Signature=babf9174c6c1484d84b54b5d087e2aa405563556c1e690af9fac5d7df9afd137&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-06-16%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB%252011.47.19.png%22&x-id=GetObject)
 
 코드스쿼드에서 제공해준 Figma를 참고하여 프로젝트에 존재하는 모든 버튼 컴포넌트의 스타일들을 정의해두는 것! 위와같이 모든 경우의 컴포넌트를 다 만들어두고 속성값을 참고하는 용도로 사용하곤 했었다.
 
@@ -16,7 +14,7 @@
 
 스토리북의 Controls를 사용하여 Props에 따른 스타일들을 전부 확인이 가능한데 일부러 속성값들을 다 지정 한 컴포넌트들을 좌르륽 만들 필요가 있을까?
 
-![스크린샷 2022-06-15 오후 10.18.11.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/14cefe4c-0dbe-4a98-a80b-8bb3ba2748ce/스크린샷_2022-06-15_오후_10.18.11.png)
+![스크린샷 2022-06-15 오후 10.18.11.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/14cefe4c-0dbe-4a98-a80b-8bb3ba2748ce/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-06-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.18.11.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220620%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220620T154237Z&X-Amz-Expires=86400&X-Amz-Signature=db696278e6737b83b1bf0cd3eea3d7c63d5ad2556a2f99a00dcc47a853af6147&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-06-15%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE%252010.18.11.png%22&x-id=GetObject)
 
 그렇지 않아도 이전 airbnb 미션에서 위와 같은 리뷰를 받은 적이 있다.
 
